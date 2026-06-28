@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prajwal Kafle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+    }
+    h1, h2, h3 {
+      font-family: "Lora", serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .nav-link {
+      color: #555;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-link:hover {
+      color: #2563eb;
+    }
+    .tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #1a1a1a;
+      text-decoration: none;
+      font-size: 0.95rem;
+      padding: 14px 18px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      background: #fff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .contact-link:hover {
+      border-color: #2563eb;
+      box-shadow: 0 2px 12px rgba(37,99,235,0.08);
+    }
+    .skill-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .skill-row:last-child {
+      border-bottom: none;
+    }
+    .skill-num {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      font-weight: 600;
+      min-width: 24px;
+      padding-top: 2px;
+    }
+    a { text-decoration: none; }
+  </style>
+</head>
+<body>
+
+
+<nav class="fixed top-0 w-full bg-white border-b border-gray-100 z-50">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <span style="font-family:Lora,serif;font-weight:700;font-size:1.2rem;">Prajwal!</span>
+    <div class="flex items-center gap-8">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+
+<section class="max-w-5xl mx-auto px-6" style="padding-top: 130px; padding-bottom: 90px;">
+  <div class="flex flex-col md:flex-row items-start gap-12">
+
+    
+    <div style="flex-shrink:0;">
+      <img
+      src="image.png"
+        alt="Prajwal Kafle"
+        style="width:170px;height:170px;object-fit:cover;object-position:top;border-radius:14px;border:1px solid #e5e7eb;"
+      />
+    </div>
+
+    <!-- Text -->
+    <div style="padding-top:8px;">
+      <p style="font-size:0.85rem;color:#9ca3af;margin-bottom:10px;letter-spacing:0.05em;">FRONTEND DEVELOPER INTERN</p>
+      <h1 style="font-size:2.6rem;font-weight:700;line-height:1.15;margin-bottom:18px;">
+        Prajwal Kafle
+      </h1>
+      <p style="color:#555;line-height:1.8;max-width:480px;font-size:0.97rem;margin-bottom:28px;">
+        I am a BSc Computing student at Ithari International College, currently interning at Sajilo Intern Pvt. Ltd. where I am learning frontend development. I enjoy building simple, clean things for the web and I am still figuring out what kind of developer I want to be.
+      </p>
+      <div class="flex gap-3 flex-wrap">
+        <a href="#contact" style="background:#2563eb;color:#fff;padding:11px 26px;border-radius:8px;font-size:0.9rem;font-weight:600;">Get in touch</a>
+        <a href="https://github.com/prajwalkafle17-ship-it" target="_blank" style="border:1px solid #e5e7eb;color:#1a1a1a;padding:11px 26px;border-radius:8px;font-size:0.9rem;font-weight:600;">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" style="background:#f9fafb;padding:80px 0;">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row gap-16">
+
+      <div style="flex:1;">
+        <p style="font-size:0.75rem;color:#9ca3af;font-weight:600;letter-spacing:0.1em;margin-bottom:14px;">ABOUT ME</p>
+        <h2 style="font-size:1.9rem;font-weight:700;margin-bottom:20px;line-height:1.3;">A bit about who I am</h2>
+        <p style="color:#555;line-height:1.85;font-size:0.96rem;margin-bottom:16px;">
+          My name is Prajwal Kafle and I am from Nepal. I study BSc (Hons) Computing at Ithari International College, which is affiliated with London Metropolitan University. I got interested in web development because I spend a lot of time on the internet and always wondered how things are built.
+        </p>
+        <p style="color:#555;line-height:1.85;font-size:0.96rem;margin-bottom:16px;">
+          Right now I am in my second week of internship at Sajilo Intern Pvt. Ltd. In the first week I worked on HTML and Tailwind CSS, and this portfolio is actually my week two task. I also have an interest in content creation and I manage my own social media.
+        </p>
+        <p style="color:#555;line-height:1.85;font-size:0.96rem;">
+          I am still early in my journey but I am putting in the work every day.
+        </p>
+      </div>
+
+      <div style="flex:0 0 240px;">
+        <p style="font-size:0.75rem;color:#9ca3af;font-weight:600;letter-spacing:0.1em;margin-bottom:14px;">QUICK INFO</p>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div>
+            <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:2px;">Degree</p>
+            <p style="font-size:0.95rem;font-weight:600;">BSc (Hons) Computing</p>
+          </div>
+          <div>
+            <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:2px;">College</p>
+            <p style="font-size:0.95rem;font-weight:600;">Ithari International College</p>
+          </div>
+          <div>
+            <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:2px;">Affiliation</p>
+            <p style="font-size:0.95rem;font-weight:600;">London Metropolitan University</p>
+          </div>
+          <div>
+            <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:2px;">Currently</p>
+            <p style="font-size:0.95rem;font-weight:600;">Intern at Sajilo Intern Pvt. Ltd.</p>
+          </div>
+          <div>
+            <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:2px;">Based in</p>
+            <p style="font-size:0.95rem;font-weight:600;">Nepal</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" style="padding:80px 0;">
+  <div class="max-w-5xl mx-auto px-6">
+    <p style="font-size:0.75rem;color:#9ca3af;font-weight:600;letter-spacing:0.1em;margin-bottom:14px;">SKILLS</p>
+    <h2 style="font-size:1.9rem;font-weight:700;margin-bottom:10px;">What I know so far</h2>
+    <p style="color:#9ca3af;font-size:0.9rem;margin-bottom:40px;">I am still learning. This is an honest list of where I am right now.</p>
+
+    <div style="border-top:1px solid #f3f4f6;">
+
+      <div class="skill-row">
+        <span class="skill-num">01</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">HTML</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">I can build the structure of web pages using semantic HTML tags. I understand how elements like headings, sections, links, forms, and lists work together.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">HTML5</span>
+            <span class="tag">Semantic Markup</span>
+            <span class="tag">Forms</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-num">02</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">CSS and Tailwind CSS</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">I can style web pages and make them responsive. I use Tailwind CSS at my internship which has helped me understand utility-first styling quickly.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">CSS3</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-num">03</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">Python</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">I have studied Python as part of my degree. I can write basic scripts, work with loops, functions, and handle simple data.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">Python</span>
+            <span class="tag">Scripting</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-num">04</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">Database</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">I have learnt database concepts and SQL through my college coursework. I understand how to create tables, write queries, and manage data.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">SQL</span>
+            <span class="tag">Database Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-num">05</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">Content Creation</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">Outside of coding, I create content on social media. I manage my own Instagram and I enjoy the creative side of communicating ideas online.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">Social Media</span>
+            <span class="tag">Instagram</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-num">06</span>
+        <div>
+          <p style="font-weight:600;font-size:1rem;margin-bottom:4px;">React (currently learning)</p>
+          <p style="color:#6b7280;font-size:0.88rem;line-height:1.7;">I just started learning React at my internship. I am getting familiar with components and JSX. It is still early but I am picking it up.</p>
+          <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="tag">React.js</span>
+            <span class="tag">In Progress</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="education" style="background:#f9fafb;padding:80px 0;">
+  <div class="max-w-5xl mx-auto px-6">
+    <p style="font-size:0.75rem;color:#9ca3af;font-weight:600;letter-spacing:0.1em;margin-bottom:14px;">EDUCATION</p>
+    <h2 style="font-size:1.9rem;font-weight:700;margin-bottom:40px;">Where I study</h2>
+
+    <div style="border:1px solid #e5e7eb;border-radius:12px;padding:32px;background:white;max-width:580px;">
+      <div style="display:flex;align-items:flex-start;gap:16px;">
+        <div style="background:#eff6ff;border-radius:8px;padding:10px;flex-shrink:0;">
+          <svg width="22" height="22" fill="none" stroke="#2563eb" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <div>
+          <p style="font-size:0.8rem;color:#9ca3af;margin-bottom:4px;">Undergraduate</p>
+          <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:4px;">BSc (Hons) Computing</h3>
+          <p style="color:#555;font-size:0.92rem;margin-bottom:2px;">Ithari International College</p>
+          <p style="color:#9ca3af;font-size:0.84rem;margin-bottom:14px;">Affiliated with London Metropolitan University, UK</p>
+          <span style="background:#eff6ff;color:#2563eb;padding:4px 12px;border-radius:6px;font-size:0.78rem;font-weight:600;">Currently Enrolled</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" style="padding:80px 0;">
+  <div class="max-w-5xl mx-auto px-6">
+    <p style="font-size:0.75rem;color:#9ca3af;font-weight:600;letter-spacing:0.1em;margin-bottom:14px;">CONTACT</p>
+    <h2 style="font-size:1.9rem;font-weight:700;margin-bottom:10px;">Let's connect</h2>
+    <p style="color:#6b7280;font-size:0.95rem;margin-bottom:40px;max-width:420px;">I am open to opportunities, collaborations, or just a good conversation. Feel free to reach out through any of these.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;max-width:680px;">
+
+      <a href="mailto:prajwalkafle171@gmail.com" class="contact-link">
+        <svg width="18" height="18" fill="none" stroke="#2563eb" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        <div>
+          <p style="font-size:0.75rem;color:#9ca3af;margin-bottom:1px;">Email</p>
+          <p style="font-size:0.88rem;font-weight:500;">prajwalkafle171@gmail.com</p>
+        </div>
+      </a>
+
+      <a href="tel:+9779706111278" class="contact-link">
+        <svg width="18" height="18" fill="none" stroke="#2563eb" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.78a16 16 0 0 0 6 6l.54-.54a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.21 16.92z"/></svg>
+        <div>
+          <p style="font-size:0.75rem;color:#9ca3af;margin-bottom:1px;">Phone</p>
+          <p style="font-size:0.88rem;font-weight:500;">+977 9706111278</p>
+        </div>
+      </a>
+
+      <a href="https://github.com/prajwalkafle17-ship-it" target="_blank" class="contact-link">
+        <svg width="18" height="18" fill="#2563eb" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        <div>
+          <p style="font-size:0.75rem;color:#9ca3af;margin-bottom:1px;">GitHub</p>
+          <p style="font-size:0.88rem;font-weight:500;">prajwalkafle17</p>
+        </div>
+      </a>
+
+      <a href="https://www.linkedin.com/in/prajwal-kafle-63491b3ba/" target="_blank" class="contact-link">
+        <svg width="18" height="18" fill="#2563eb" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <div>
+          <p style="font-size:0.75rem;color:#9ca3af;margin-bottom:1px;">LinkedIn</p>
+          <p style="font-size:0.88rem;font-weight:500;">Prajwal Kafle</p>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/prajwal_kafle17/" target="_blank" class="contact-link">
+        <svg width="18" height="18" fill="#2563eb" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        <div>
+          <p style="font-size:0.75rem;color:#9ca3af;margin-bottom:1px;">Instagram</p>
+          <p style="font-size:0.88rem;font-weight:500;">@prajwal_kafle17</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<footer style="border-top:1px solid #f3f4f6;padding:28px 24px;text-align:center;">
+  <p style="font-size:0.82rem;color:#9ca3af;">Prajwal Kafle, 2025. Built using HTML and Tailwind CSS.</p>
+</footer>
+
+</body>
+</html>
